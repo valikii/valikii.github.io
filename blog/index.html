@@ -1,0 +1,18 @@
+---
+title: Blog
+description: Notes on backend engineering, Python, and building SaaS and insurance platforms.
+---
+    <section class="section container blog-index">
+      <div class="section-head">
+        <p class="kicker">// blog</p>
+        <h1 class="page-title">Notes from <span class="hl">the backend.</span></h1>
+        <p class="sub">Writing about Python, architecture and the systems I build. <a href="{{ '/blog/feed.xml' | relative_url }}">RSS feed</a></p>
+      </div>
+      {% if site.posts.size > 0 %}
+      <div class="posts">
+        {% for post in site.posts %}{% include post-card.html post=post %}{% endfor %}
+      </div>
+      {% else %}
+      <p class="sub">The first post is on its way.</p>
+      {% endif %}
+    </section>

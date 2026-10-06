@@ -1,0 +1,12 @@
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="{{ '/' | relative_url }}" class="logo"><span class="prompt">~/</span>ali-emadi-valiki<span class="caret">_</span></a>
+    <nav>
+      <a href="{{ '/#callingow' | relative_url }}">callingow</a>
+      <a href="{{ '/#work' | relative_url }}">work</a>
+      {% if site.posts.size > 0 %}<a href="{{ '/blog/' | relative_url }}" class="nav-blog">blog</a>{% else %}<a href="{{ '/#oss' | relative_url }}">oss</a>{% endif %}
+      <a href="{{ '/#stack' | relative_url }}">stack</a>
+      <a href="{{ '/#contact' | relative_url }}" class="nav-cta">say hi</a>
+    </nav>
+  </div>
+</header>

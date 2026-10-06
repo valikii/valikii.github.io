@@ -1,0 +1,30 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23c6ff3d'/><text x='16' y='22' font-family='monospace' font-size='15' font-weight='700' fill='%230a0a0b' text-anchor='middle'>AE</text></svg>">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/favicon-32.png' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
+<meta name="theme-color" content="#0a0a0b">
+{% feed_meta %}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/styles.css' | relative_url }}">
+{% if page.url == "/" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Ali Emadi Valiki",
+  "jobTitle": "Backend Software Engineer",
+  "url": "{{ site.url }}{{ site.baseurl }}/",
+  "email": "mailto:ali.emadivaliki@gmail.com",
+  "sameAs": ["https://github.com/valikii", "https://linkedin.com/in/ali-emadi-valiki/"],
+  "knowsAbout": ["Python", "Flask", "MongoDB", "Redis", "Elasticsearch", "Celery", "Microservices"]
+}
+</script>
+{% endif %}
+<script>document.documentElement.classList.add('js');</script>
+{% if site.goatcounter != "" and jekyll.environment == "production" %}
+<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+{% endif %}
